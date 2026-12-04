@@ -2,3 +2,7 @@
 
 # Proguard rules not owned by core SystemUI
 -keep class co.aospa.** { *; }
+
+# At a Glance and Now Playing are inflated from XML and parsed by name
+-keep class com.android.systemui.smartspace.** { *; }
+-keep class com.google.android.systemui.** { *; }
